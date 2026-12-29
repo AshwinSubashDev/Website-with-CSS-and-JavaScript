@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallowHub | Video Games</title>
+
+    <link rel="stylesheet" href="Styles/reset.css">
+    <link rel="stylesheet" href="Styles/theme.css">
+    <link rel="stylesheet" href="Styles/responsive-topnav.css">
+    <link rel="stylesheet" href="Styles/website.css">
+    <link rel="stylesheet" href="Styles/subpage.css">
+    <link rel="stylesheet" href="Styles/print.css" media="print">
+  </head>
+
+  <body id="TOP">
+    <!-- Main navigation -->
+    <header>
+      <nav aria-label="Main" id="mainNav">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="dropdown">Play &#9662;
+            <ul class="dropdown-content">
+              <li><a href="videogames.html">Video Games</a></li>
+              <li>Tabletop/Party Games</li>
+            </ul>
+          </li>
+          <li class="dropdown">Read &#9662;
+            <ul class="dropdown-content">
+              <li>Books (Fiction)</li>
+              <li>True Stories</li>
+            </ul>
+          </li>
+          <li class="dropdown">Watch &#9662;
+            <ul class="dropdown-content">
+              <li><a href="classics.html">Horror Classics</a></li>
+              <li>Movies &amp; TV</li>
+              <li>Free Short Films</li>
+            </ul>
+          </li>
+          <li class="dropdown">Visit &#9662;
+            <ul class="dropdown-content">
+              <li>Scary Locations</li>
+              <li>Safety and Etiquette</li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- All title card graphics on this page are original designs created by me via Canva -->
+    <main class="subpage">
+      <!-- Page description -->
+      <section class="page-intro" aria-labelledby="pageTitle">
+        <p class="section-number">PLAY</p>
+        <h1 id="pageTitle">Video Games</h1>
+        <p>
+          Watching a horror movie or reading a scary book lets you experience the terror from a safe distance, as you watch the scare happen to someone else. Playing a horror game, on the other hand, drops you straight into the dark with your heart pounding and your hands on the controller. Capturing that first-hand anticipation and creeping dread is a huge part of the classic Halloween excitement I am aiming to bring back with HallowHub, and it is the exact reason horror games get a dedicated page of their own.
+        </p>
+      </section>
+
+      <div class="browse-layout">
+        <!-- Filters -->
+        <aside class="filters" aria-label="Filters">
+          <h2>Filters</h2>
+          <form>
+            <fieldset>
+              <legend>Scare Level</legend>
+              <label><input type="checkbox" name="tier" value="1" checked> Tier 1 (least scary)</label>
+              <label><input type="checkbox" name="tier" value="2" checked> Tier 2</label>
+              <label><input type="checkbox" name="tier" value="3" checked> Tier 3 (most scary)</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Console / Device</legend>
+              <label><input type="checkbox" name="platform" value="pc" checked> PC</label>
+              <label><input type="checkbox" name="platform" value="playstation" checked> PlayStation</label>
+              <label><input type="checkbox" name="platform" value="xbox" checked> Xbox</label>
+              <label><input type="checkbox" name="platform" value="switch" checked> Nintendo Switch</label>
+              <label><input type="checkbox" name="platform" value="mobile" checked> Mobile</label>
+            </fieldset>
+
+            <button type="reset" class="filter-reset">Reset filters</button>
+          </form>
+        </aside>
+
+        <!-- Entries -->
+        <section class="entries" aria-label="Video game entries">
+          <div class="entry-grid">
+            <article class="entry-card" data-tier="3" data-platforms="pc playstation xbox switch mobile" data-entry="aliengame">
+              <div class="entry-image"><img src="./Images/aliengame.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Alien: Isolation</button></h3>
+                <p>15 years after the events of the 1979 film Alien, Ellen Ripley’s daughter is trapped on an alien-infested space station that holds clues pertaining to her mother's disappearance</p>
+                <span class="scare-badge">Tier 3</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="1" data-platforms="pc playstation xbox switch" data-entry="dbd">
+              <div class="entry-image"><img src="./Images/dbd.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Dead by Daylight</button></h3>
+                <p>"Death is Not an Escape"</p>
+                <span class="scare-badge">Tier 1</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="3" data-platforms="pc playstation xbox" data-entry="deadspace">
+              <div class="entry-image"><img src="./Images/deadspace.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Dead Space (2023)</button></h3>
+                <p>Engineer Isaac Clarke boards a mining ship that has stopped responding. The crew is gone, and whatever has replaced them is hunting him through the wreckage</p>
+                <span class="scare-badge">Tier 3</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="1" data-platforms="pc playstation xbox switch mobile" data-entry="ddlc">
+              <div class="entry-image"><img src="./Images/ddlc.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Doki Doki Literature Club</button></h3>
+                <p>"Will you write the way into their heart?"</p>
+                <span class="scare-badge">Tier 1</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="2" data-platforms="pc playstation xbox switch mobile" data-entry="fnaf">
+              <div class="entry-image"><img src="./Images/fnaf.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Five Nights at Freddy’s (2014)</button></h3>
+                <p>"Welcome to your new summer job at Freddy Fazbear's Pizza, where kids and parents alike come for entertainment and food!"</p>
+                <span class="scare-badge">Tier 2</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="1" data-platforms="pc playstation xbox switch mobile" data-entry="ln">
+              <div class="entry-image"><img src="./Images/ln.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Little Nightmares</button></h3>
+                <p>In a dark, mysterious world, a hungry little girl tries to escape an underwater vessel crawling with monstrous beings</p>
+                <span class="scare-badge">Tier 1</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="2" data-platforms="pc playstation xbox switch mobile" data-entry="re2">
+              <div class="entry-image"><img src="./Images/re2.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Resident Evil 2 (2019)</button></h3>
+                <p>Two newcomers arrive in Raccoon City on the night it falls. They search a police station for a way out while something follows them through it</p>
+                <span class="scare-badge">Tier 2</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="3" data-platforms="pc playstation xbox" data-entry="sh2">
+              <div class="entry-image"><img src="./Images/sh.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Silent Hill 2 (2024)</button></h3>
+                <p>James Sunderland receives a letter from his wife, who died three years earlier. It tells him to meet her in Silent Hill</p>
+                <span class="scare-badge">Tier 3</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="2" data-platforms="pc playstation" data-entry="ud">
+              <div class="entry-image"><img src="./Images/ud.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Until Dawn (2015)</button></h3>
+                <p>Eight friends stay at a mountain lodge a year after a tragedy happened there. Your choices will shape how their experience goes</p>
+                <span class="scare-badge">Tier 2</span>
+              </div>
+            </article>
+          </div>
+
+          <p class="no-results" role="status" hidden>We couldn't find a match with these filters. Please broaden your search.</p>
+        </section>
+      </div>
+    </main>
+
+    <!-- Entry popup shell -->
+    <dialog id="entryDialog" class="entry-dialog" aria-label="Game details">
+      <div class="dialog-bar">
+        <button type="button" class="dialog-return" data-close>&larr; Back to Video Games</button>
+      </div>
+      <div class="dialog-content" id="entryDialogContent"></div>
+    </dialog>
+
+    <!-- Entry Popup: Doki Doki Literature Club -->
+    <template id="entry-ddlc">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/ddlc.jpg" alt="Doki Doki Literature Club">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Doki Doki Literature Club</h2>
+            <p class="detail-meta">Team Salvato &middot; Released September 22, 2017 &middot; Visual Novel / Psychological Horror</p>
+            <p><span class="scare-badge">Tier 1</span></p>
+            <p>
+              <strong>Rating:</strong> 8.2 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, Xbox, Nintendo Switch and Mobile.
+              The original is free on PC, and consoles get the expanded <em>Plus!</em> edition.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/698780/Doki_Doki_Literature_Club/" target="_blank" rel="noopener noreferrer">Steam: Original Version (Free)</a>
+                <a href="http://ddlc.plus/buy" target="_blank" rel="noopener noreferrer">Official Plus! Site</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            You play as a high school student who reluctantly joins his school's literature club at the urging of his friend Sayori, giving you the chance to romantically pursue her or fellow members Yuri and Natsuki through the writing of poems, while club president Monika plays a central role in the story throughout it all. Featuring an unconventional structure with multiple endings and unlockable character scenes, it appears as an ordinary, lighthearted dating simulator.
+          </p>
+          <p>
+            The original 2017 release of Doki Doki Literature Club! is completely free-to-play and includes the full base story, whereas Doki Doki Literature Club Plus! (2021) is a paid version that bundles the original game with six new side stories, upgraded HD visuals, a built-in music player, an art gallery, and console support.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This game is not suitable for children or those who are easily disturbed
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#ln">Little Nightmares</a></li>
+            <li><a href="#sh2">Silent Hill 2 (2024)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 7, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Dead by Daylight -->
+    <template id="entry-dbd">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/dbd.jpg" alt="Dead by Daylight">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Dead by Daylight</h2>
+            <p class="detail-meta">Behaviour Interactive Inc &middot; Released June 14, 2016 &middot; Survival Horror</p>
+            <p><span class="scare-badge">Tier 1</span></p>
+            <p>
+              <strong>Rating:</strong> 7.2 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, Xbox and Nintendo Switch.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/381210/Dead_by_Daylight/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://www.xbox.com/en-US/games/store/dead-by-daylight/c0n22p73qz60" target="_blank" rel="noopener noreferrer">Xbox</a>
+                <a href="https://www.playstation.com/en-ca/games/dead-by-daylight/?srsltid=AY6E962gDE9ScqSOQT0Pk_su6AkK8vSNmemr8Omc2H_Yp0rImGqpO4ET" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.nintendo.com/en-ca/store/products/dead-by-daylight-switch/" target="_blank" rel="noopener noreferrer">Nintendo Switch</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Dead by Daylight is an online four-versus-one multiplayer survival horror game where one player takes on the role of a ruthless Killer while four others play as Survivors. When playing as the Killer, your goal is to hunt down the Survivors and sacrifice them on hooks to appease a dark, spiritual force called the Entity. As a Survivor you have to avoid captivity and work together with other survivors to repair five generators, powering up the exit gates so you can escape alive. In addition to original characters with their own stories, the game features a massive roster of licensed characters from iconic horror movies, TV shows, and video games.
+          </p>
+          <p>
+            Dead by Daylight can be a tense and terrifying experience initially, but as you gain more experience as a player, the cat-and-mouse gameplay starts to feel more strategy-oriented than genuinely scary, which is why it finds itself in Tier 1.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#ud">Until Dawn (2015)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 7, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Five Nights at Freddy's -->
+    <template id="entry-fnaf">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/fnaf.jpg" alt="Five Nights at Freddy's">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Five Nights at Freddy’s (2014)</h2>
+            <p class="detail-meta">Scott Cawthon &middot; Released August 8, 2014 &middot; Survival Horror</p>
+            <p><span class="scare-badge">Tier 2</span></p>
+            <p>
+              <strong>Rating:</strong> 7.4 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, Xbox, Nintendo Switch, and Mobile.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://store.playstation.com/en-ca/product/UP5549-CUSA16870_00-FNAF100000000000" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.xbox.com/en-CA/games/store/five-nights-at-freddys/9n5253j559lr" target="_blank" rel="noopener noreferrer">Xbox</a>
+                <a href="https://www.nintendo.com/en-ca/store/products/five-nights-at-freddys-switch/" target="_blank" rel="noopener noreferrer">Nintendo Switch</a>
+                <a href="https://apps.apple.com/us/app/five-nights-at-freddys/id912536422" target="_blank" rel="noopener noreferrer">iOS App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.scottgames.fivenightsatfreddys" target="_blank" rel="noopener noreferrer">Google Play Store</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            You play as Mike Schmidt, a night security guard trying to survive his shifts at a family pizzeria where the animatronic mascots come to life and roam the building, searching for any signs of human life. Stuck in your security office, players have to track their movements on surveillance cameras and shut heavy steel doors to block them from getting inside. However, checking the cameras and keeping the doors closed drains a limited power supply, leaving you completely defenseless in the dark if the electricity runs out. Let even one animatronic slip into the office, and you are met with a sudden jump scare and a game over.
+          </p>
+          <p>
+            Being one of, if not the most, recognizable entries from the mascot horror subgenre, Five Nights at Freddy's is a modern classic that everyone should take the time to check out at some point. 
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This game contains intense jump scares, loud noises, flashing lights, and disturbing horror themes, and may not be suitable for children or those who are easily disturbed
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#ln">Little Nightmares</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 7, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Resident Evil 2 (2019) -->
+    <template id="entry-re2">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/re2.jpg" alt="Resident Evil 2 Remake">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Resident Evil 2 (2019)</h2>
+            <p class="detail-meta">Capcom &middot; Released January 25, 2019 &middot; Survival Horror</p>
+            <p><span class="scare-badge">Tier 2</span></p>
+            <p>
+              <strong>Rating:</strong> 9.0 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, Xbox, Switch, Mobile.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/883710/Resident_Evil_2/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://www.playstation.com/en-ca/games/resident-evil-2/" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.xbox.com/en-CA/games/store/resident-evil-2/BWMH951M3G3P" target="_blank" rel="noopener noreferrer">Xbox</a>
+                <a href="https://www.nintendo.com/en-ca/store/products/resident-evil-2-deluxe-edition-switch-2/" target="_blank" rel="noopener noreferrer">Nintendo Switch</a>
+                <a href="https://apps.apple.com/ca/app/resident-evil-2/id1640632432" target="_blank" rel="noopener noreferrer">iOS</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            A remake of the 1998 classic, Resident Evil 2 puts you in control of rookie cop Leon S. Kennedy and college student Claire Redfield as they fight to escape Raccoon City after a viral outbreak turns its citizens into flesh-eating zombies and terrifying monsters.
+          </p>
+          <p>
+            The game lets you play as one of Leon or Claire. Your choice shapes the entire playthrough, changing your available weapons, accessible areas, items, final boss, and supporting cast, with Leon teaming up with mysterious FBI agent Ada Wong to investigate the Umbrella Corporation while Claire works to protect Sherry Birkin, the young daughter of an Umbrella executive being hunted by a relentless monster.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#deadspace">Dead Space (2023)</a></li>
+            <li><a href="#sh2">Silent Hill 2 (2024)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Silent Hill 2 (2024) -->
+    <template id="entry-sh2">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/sh.jpg" alt="Silent Hill 2 Remake">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Silent Hill 2 (2024)</h2>
+            <p class="detail-meta">Bloober Team / Konami &middot; Released October 8, 2024 &middot; Survival Horror</p>
+            <p><span class="scare-badge">Tier 3</span></p>
+            <p>
+              <strong>Rating:</strong> 9.1 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, and Xbox.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/2124490/SILENT_HILL_2/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://www.playstation.com/en-ca/games/silent-hill-2/" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.xbox.com/en-US/games/store/silent-hill-2/9pnvdqkpjrqv" target="_blank" rel="noopener noreferrer">Xbox</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            A remake of the 2001 psychological horror classic, Silent Hill 2 follows a man named James Sunderland as he travels to the eerie, fog-shrouded town in Maine after receiving a mysterious letter from his late wife, Mary, claiming she is waiting for him there.
+          </p>
+          <p>
+            The game unfolds across distinct chapters and areas that mirror James's psychological and emotional spiral, taking you through fog-choked streets, rundown apartments, and iconic locations like Brookhaven Hospital and the Lakeview Hotel. Relying on just a flashlight and a map to navigate the dimly lit spaces, you have to solve puzzles and scavenge for key items to unlock new paths, all while the unsettling sound design and environmental details keep the tension sky-high. To defend yourself, you can use makeshift melee weapons like a wooden plank or a steel pipe, alongside firearms like a pistol and a shotgun. Combat is intentionally clunky and vulnerable, forcing you to carefully conserve the evidently scarce ammunition and healing items to stay alive.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#re2">Resident Evil 2 (2019)</a></li>
+            <li><a href="#ddlc">Doki Doki Literature Club</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Alien: Isolation -->
+    <template id="entry-aliengame">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/aliengame.jpg" alt="Alien: Isolation">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Alien: Isolation</h2>
+            <p class="detail-meta">Creative Assembly / SEGA &middot; Released October 7, 2014 &middot; Survival Horror</p>
+            <p><span class="scare-badge">Tier 3</span></p>
+            <p>
+              <strong>Rating:</strong> 8.6 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, Xbox, Nintendo Switch, and Mobile.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/214490/Alien_Isolation/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://www.playstation.com/en-ca/games/alien-isolation/" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.xbox.com/en-CA/games/store/alien-isolation/C1H9V6SLK2K5" target="_blank" rel="noopener noreferrer">Xbox</a>
+                <a href="https://www.nintendo.com/en-ca/store/products/alien-isolation-switch/" target="_blank" rel="noopener noreferrer">Nintendo Switch</a>
+                <a href="https://apps.apple.com/us/app/alien-isolation/id1573029040" target="_blank" rel="noopener noreferrer">iOS App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.feralinteractive.alienisolation_android&hl=en_CA" target="_blank" rel="noopener noreferrer">Google Play Store</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+           Alien: Isolation is a first-person survival horror game where you play as Amanda Ripley, as she tries to survive aboard a dangerous space station. Rather than relying on brute force, the game pushes you to use stealth and quick thinking to dodge, outsmart, or take down threats as you work your way through the story. Across 19 different missions, you’ll find yourself doing everything from hacking into computers and chatting with other characters to hunting down key items as you explore new areas. Staying alive requires making smart use of your surroundings. You can sprint, climb ladders, crawl through vents, or duck behind cover, carefully peeking over or leaning around corners to check if the coast is clear. When danger gets too close, your best bet is often diving under a table or hiding inside an empty locker or cabinet until the threat passes.
+          </p>
+          <p>
+            Instead of trying to replicate the high-octane action of the 1986 sequel Aliens, Alien: Isolation captures the slow-burn tension of the <a href="classics.html#alien">original movie</a>. The game brings back that same retro, lo-fi aesthetic, giving you a gritty 1970s vision of what the future was supposed to look like.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            “Although the objective of the game is to avoid the alien, when you do have an encounter that you cannot escape from, the alien can kill the player and other characters in a graphic manner. Typically this is where the alien’s large claws are stuck through the back or abdomen, then come out the other side. This is accompanied with realistic depictions of blood and gore.” - Quote from the developers of this game
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#deadspace">Dead Space (2023)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 7, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Dead Space (2023) -->
+    <template id="entry-deadspace">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/deadspace.jpg" alt="Dead Space Remake">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Dead Space (2023)</h2>
+            <p class="detail-meta">Motive Studio / Electronic Arts &middot; Released January 27, 2023 &middot; Survival Horror</p>
+            <p><span class="scare-badge">Tier 3</span></p>
+            <p>
+              <strong>Rating:</strong> 8.8 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, and Xbox.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/1693980/Dead_Space/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://www.playstation.com/en-ca/games/dead-space/" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.xbox.com/en-CA/games/store/dead-space/9NLB6V0GNC9P" target="_blank" rel="noopener noreferrer">Xbox</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Dead Space (2023) is a survival horror game and a remake of the 2008 classic by EA Redwood Shores. Stepping into the boots of engineer Isaac Clarke, you are trapped aboard the USG Ishimura, a massive mining spaceship overrun by grotesque monsters called Necromorphs after the crew unearths a mysterious artifact known as the Marker. To survive, you have to navigate the derelict ship and fight off the relentless creatures while managing Isaac's own deteriorating sanity.
+          </p>
+          <p>
+            This is as good as survival horror gets. Being packed with relentless scares, a gripping story, and plenty of visceral action, this is a must-play if you are in the mood for a good fright.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#aliengame">Alien: Isolation</a></li>
+            <li><a href="#re2">Resident Evil 2 (2019)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 7, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Little Nightmares -->
+    <template id="entry-ln">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/ln.jpg" alt="Little Nightmares">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Little Nightmares</h2>
+            <p class="detail-meta">Tarsier Studios / Bandai Namco &middot; Released April 28, 2017 &middot; Puzzle-Platformer Horror</p>
+            <p><span class="scare-badge">Tier 1</span></p>
+            <p>
+              <strong>Rating:</strong> 8.1 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC, PlayStation, Xbox, Nintendo Switch and Mobile.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://store.steampowered.com/app/424840/Little_Nightmares/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://www.playstation.com/en-ca/games/little-nightmares/" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://www.xbox.com/en-CA/games/store/little-nightmares/BWD88K55MK5W" target="_blank" rel="noopener noreferrer">Xbox</a>
+                <a href="https://www.nintendo.com/en-ca/store/products/little-nightmares-complete-edition-switch/" target="_blank" rel="noopener noreferrer">Nintendo Switch</a>
+                <a href="https://apps.apple.com/ca/app/little-nightmares/id1620883955" target="_blank" rel="noopener noreferrer">iOS App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.playdigious.littlenightmare&hl=en" target="_blank" rel="noopener noreferrer">Google Play Store</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Little Nightmares is a creepy, fairytale-style platformer that brings all those irrational childhood anxieties rushing back. You guide a tiny girl named Six as she scrambles to get off The Maw, a sprawling, shadowy ship crawling with monsters hunting for food. Every room feels like a warped, giant-sized dollhouse that acts as both a claustrophobic trap and a puzzle box loaded with hidden secrets, pushing you to think on your feet if you want to make it out alive.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This Game may contain content not appropriate for all ages: Unrealistic Violence, Fear, Depiction of Suicide
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#ddlc">Doki Doki Literature Club</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 7, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Until Dawn (2015) -->
+    <template id="entry-ud">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/ud.jpg" alt="Until Dawn Remake">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Until Dawn (2015)</h2>
+            <p class="detail-meta">Supermassive Games / Sony Interactive Entertainment &middot; Released August 25, 2015 &middot; Interactive Drama, Survival Horror</p>
+            <p><span class="scare-badge">Tier 2</span></p>
+            <p>
+              <strong>Rating:</strong> 8.7 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Platforms:</strong> PC and PlayStation.
+            </p>
+            <section class="detail-section">
+              <h3>Where to play</h3>
+              <div class="detail-links">
+                <a href="https://www.playstation.com/en-ca/games/until-dawn/" target="_blank" rel="noopener noreferrer">PlayStation Store</a>
+                <a href="https://store.steampowered.com/app/2172010/Until_Dawn/" target="_blank" rel="noopener noreferrer">Steam (2024 Remake)</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            You take control of eight young adults trapped on Blackwood Mountain, fighting to survive until morning as deadly threats close in. Built around a butterfly effect system, every decision you make ripples through the story, determining which of the main characters live and which ones die. Between tense, split-second choices, you explore the snowy lodge and surrounding woods from a third-person perspective, searching for hidden clues to piece together the dark mystery behind the mountain.
+          </p>
+          <p>
+            A remake for PlayStation 5 and Windows was released on 4 October 2024, which can also be played in place of the 2015 version.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            "Until Dawn is a branching narrative survival horror game in which any choice of action by the player may cause other consequences later in the story. Throughout the game the player makes difficult decisions during ethical and moral dilemmas. Choices can lead to scenes of intense violence and gore of which might include characters falling to their death, character dismemberment where blood and viscera are shown, character decapitation and other violent deaths including scenes with gun shots. The game contains frequent strong language, sexually suggestive dialogue and occasional depictions of alcohol and tobacco." - Game developers
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#re2">Resident Evil 2 (2019)</a></li>
+            <li><a href="#dbd">Dead by Daylight</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Footer -->
+    <footer>
+      <p>Created by Ashwin Subash</p>
+      <p>Title posters made using Canva</p>
+      <p>HallowHub | DigiComm 2203</p>
+      <p><a href="#TOP">Back to top</a></p>
+    </footer>
+    <script src="JavaScript/responsive-topnav.js"></script>
+    <script src="JavaScript/subpage.js"></script>
+  </body>
+</html>

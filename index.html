@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallowHub | Home</title>
+
+    <link rel="stylesheet" href="Styles/reset.css">
+    <link rel="stylesheet" href="Styles/theme.css">
+    <link rel="stylesheet" href="Styles/responsive-topnav.css">
+    <link rel="stylesheet" href="Styles/website.css">
+    <link rel="stylesheet" href="Styles/home.css">
+    <link rel="stylesheet" href="Styles/print.css" media="print">
+  </head>
+
+  <body id="TOP">
+    <!-- Main navigation -->
+    <header>
+      <nav aria-label="Main" id="mainNav">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="dropdown">Play &#9662;
+            <ul class="dropdown-content">
+              <li><a href="videogames.html">Video Games</a></li>
+              <li>Tabletop/Party Games</li>
+            </ul>
+          </li>
+          <li class="dropdown">Read &#9662;
+            <ul class="dropdown-content">
+              <li>Books (Fiction)</li>
+              <li>True Stories</li>
+            </ul>
+          </li>
+          <li class="dropdown">Watch &#9662;
+            <ul class="dropdown-content">
+              <li><a href="classics.html">Horror Classics</a></li>
+              <li>Movies &amp; TV</li>
+              <li>Free Short Films</li>
+            </ul>
+          </li>
+          <li class="dropdown">Visit &#9662;
+            <ul class="dropdown-content">
+              <li>Scary Locations</li>
+              <li>Safety and Etiquette</li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Full-screen homepage banner with fixed forest background and fixed banner text -->
+    <div class="banner">
+      <!-- Banner image
+           Title: Foggy Forest
+           Source: https://pxhere.com/en/photo/536366
+           License: CC0 Public Domain
+           Retrieved: November 1, 2026 -->
+      <div id="BannerImage">
+        <div class="banner-text">
+          <h1>HallowHub</h1>
+          <p>Experience all that Horror has to offer</p>
+          <a href="#Introduction" class="banner-button">
+            GET STARTED
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling content tiles beside sticky visual panel -->
+    <main class="story-layout">
+      <div class="story-content">
+        <!-- Stage 1: Introduction -->
+        <div class="story-stage">
+          <section class="story-section" id="Introduction">
+            <div class="story-section-inner">
+              <header>
+                <p class="section-number">WELCOME</p>
+                <h2>Introduction</h2>
+              </header>
+              <p>
+                HallowHub is your home for all things horror. Whether you like movies, books, games, real-life mysteries, or haunted attractions, you'll find a catalogue of picks ranging from lighthearted chills to downright terrifying scares. Every entry is clearly marked with a scariness level (Tier 1 (least scary), 2, 3 (most scary)), so you can start somewhere comfortable for you. Whatever kind of thrill you're after, there's something here for you.
+              </p>
+              <p>
+                Browse an assortment of selections carefully curated by yours truly and make this Halloween season one to remember.
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Stage 2: Get Started -->
+        <div class="story-stage">
+          <section class="story-section" id="Get-Started">
+            <div class="story-section-inner">
+              <header>
+                <p class="section-number">EXPLORE</p>
+                <h2>Get Started</h2>
+              </header>
+              <p>
+                Not sure where to begin? Choose how you want to be scared:
+              </p>
+              <ul>
+                <li>Play: Discover horror video games and tabletop/party games for a spooky night in.</li>
+                <li>Read: Dive into fictional horror books, or uncover true stories of real events, mysteries, and legends.</li>
+                <li>Watch: Explore horror classics, movie and TV picks personally chosen by me, and public domain short films you can watch for free.</li>
+                <li>Visit: Discover scary locations you can see in person, as well as a quick reminder of proper safety and etiquette practices before you go.</li>
+              </ul>
+              <p>
+                A scare-level filter will help you narrow things down for whatever you're in the mood for.
+              </p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Stage 3: Why I Made This Site -->
+        <div class="story-stage">
+          <section class="story-section" id="Why-HallowHub">
+            <div class="story-section-inner">
+              <header>
+                <p class="section-number">PURPOSE</p>
+                <h2>Why I Made This Site</h2>
+              </header>
+              <p>
+                I wanted to create this website because I believe the Halloween spirit is less noticeable now than it was when I was younger. The excitement that once surrounded the season appears to have been lost, and I'm hoping to help rekindle some of it. Horror is also one of my favorite genres, particularly in games and films, and I like highlighting what makes it so enjoyable.
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Sticky visual column with image only -->
+      <aside class="story-visual" aria-label="HallowHub featured scene">
+        <!-- Intro image
+           Title: Man with Weapon
+           Source: https://pxhere.com/en/photo/714473
+           License: CC0 Public Domain
+           Retrieved: December 3, 2026 -->
+       <div class="story-visual-image is-active" data-visual="0"></div>
+        <!-- Explore image
+           Title: Person peering through Hole
+           Source: https://pxhere.com/en/photo/636890
+           License: CC0 Public Domain
+           Retrieved: December 3, 2026 -->
+       <div class="story-visual-image" data-visual="1"></div>
+        <!-- Purpose image
+           Title: Person in Tunnel
+           Source: https://pxhere.com/en/photo/863174
+           License: CC0 Public Domain
+           Retrieved: December 3, 2026 -->
+       <div class="story-visual-image" data-visual="2"></div>
+       <div class="visual-shade"></div>
+     </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>Created by Ashwin Subash</p>
+      <p>HallowHub | DigiComm 2203</p>
+      <p><a href="#TOP">Back to top</a></p>
+    </footer>
+    <script src="JavaScript/responsive-topnav.js"></script>
+    <script src="JavaScript/home.js"></script>
+  </body>
+</html>

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallowHub | Horror Classics</title>
+
+    <link rel="stylesheet" href="Styles/reset.css">
+    <link rel="stylesheet" href="Styles/theme.css">
+    <link rel="stylesheet" href="Styles/responsive-topnav.css">
+    <link rel="stylesheet" href="Styles/website.css">
+    <link rel="stylesheet" href="Styles/subpage.css">
+    <link rel="stylesheet" href="Styles/print.css" media="print">
+  </head>
+
+  <body id="TOP">
+    <!-- Main navigation -->
+    <header>
+      <nav aria-label="Main" id="mainNav">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="dropdown">Play &#9662;
+            <ul class="dropdown-content">
+              <li><a href="videogames.html">Video Games</a></li>
+              <li>Tabletop/Party Games</li>
+            </ul>
+          </li>
+          <li class="dropdown">Read &#9662;
+            <ul class="dropdown-content">
+              <li>Books (Fiction)</li>
+              <li>True Stories</li>
+            </ul>
+          </li>
+          <li class="dropdown">Watch &#9662;
+            <ul class="dropdown-content">
+              <li><a href="classics.html">Horror Classics</a></li>
+              <li>Movies &amp; TV</li>
+              <li>Free Short Films</li>
+            </ul>
+          </li>
+          <li class="dropdown">Visit &#9662;
+            <ul class="dropdown-content">
+              <li>Scary Locations</li>
+              <li>Safety and Etiquette</li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- All title card graphics on this page are original designs created by me via Canva -->
+    <main class="subpage">
+      <!-- Page description -->
+      <section class="page-intro" aria-labelledby="pageTitle">
+        <p class="section-number">WATCH</p>
+        <h1 id="pageTitle">Horror Classics</h1>
+        <p>
+          Horror movies have always been at the heart of what Halloween feels like for so many people: the lights turned down low, a blanket pulled up tight, and often a room full of people peeking through their fingers during the worst parts. Capturing that shared, slightly-nervous excitement is exactly what I am hoping to bring back, and these are the classics I would start with.
+        </p>
+        <p>
+          The picks below are cornerstones of the horror genre, ranging from relentless slashers to supernatural and sci-fi chillers. Pick one, gather some friends, and make it a time to remember.
+        </p>
+      </section>
+
+      <div class="browse-layout">
+        <!-- Filters -->
+        <aside class="filters" aria-label="Filters">
+          <h2>Filters</h2>
+          <form>
+            <fieldset>
+              <legend>Scare Level</legend>
+              <label><input type="checkbox" name="tier" value="1" checked> Tier 1 (least scary)</label>
+              <label><input type="checkbox" name="tier" value="2" checked> Tier 2</label>
+              <label><input type="checkbox" name="tier" value="3" checked> Tier 3 (most scary)</label>
+            </fieldset>
+
+            <button type="reset" class="filter-reset">Reset filters</button>
+          </form>
+        </aside>
+
+        <!-- Entries -->
+        <section class="entries" aria-label="Horror classics entries">
+          <div class="entry-grid">
+            <article class="entry-card" data-tier="2" data-entry="elmstreet">
+              <div class="entry-image"><img src="./Images/nightmare.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">A Nightmare on Elm Street (1984)</button></h3>
+                <p>A group of teenagers keep having the same nightmare about a man with a bladed glove. What's worse is that what happens to them in the dream happens to them for real</p>
+                <span class="scare-badge">Tier 2</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="3" data-entry="alien">
+              <div class="entry-image"><img src="./Images/alienmovie.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Alien (1979)</button></h3>
+                <p>The crew of a commercial spacecraft is woken to investigate a distress signal. Something alive soon comes aboard</p>
+                <span class="scare-badge">Tier 3</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="1" data-entry="fd">
+              <div class="entry-image"><img src="./Images/fd.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Final Destination (2000)</button></h3>
+                <p>A student has a premonition of a plane exploding and gets off before takeoff. The people who followed his example begin to die one by one soon after</p>
+                <span class="scare-badge">Tier 1</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="2" data-entry="halloween">
+              <div class="entry-image"><img src="./Images/halloween.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Halloween (1978)</button></h3>
+                <p>"It's the boogeyman! The boogeyman's outside!"</p>
+                <span class="scare-badge">Tier 2</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="1" data-entry="predator">
+              <div class="entry-image"><img src="./Images/predator.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Predator (1987)</button></h3>
+                <p>A rescue mission deep in a jungle goes as planned, until the team starts disappearing on the way out. Whatever is hunting them can't be seen, and their firepower doesn't seem to matter</p>
+                <span class="scare-badge">Tier 1</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="3" data-entry="saw">
+              <div class="entry-image"><img src="./Images/saw.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Saw (2004)</button></h3>
+                <p>Two strangers wake up chained in a bathroom, with a recorded message explaining the rules of a game neither of them remember agreeing to play</p>
+                <span class="scare-badge">Tier 3</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="2" data-entry="scream">
+              <div class="entry-image"><img src="./Images/scream.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">Scream (1996)</button></h3>
+                <p>A masked killer has been going around calling people by phone before attacking them. He tests them on horror movie rules, and anyone who gets them wrong doesn't survive to tell the tale</p>
+                <span class="scare-badge">Tier 2</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="1" data-entry="sixthsense">
+              <div class="entry-image"><img src="./Images/ss.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">The Sixth Sense (1999)</button></h3>
+                <p>A child psychologist takes on a withdrawn, frightened boy. The boy is hiding something...</p>
+                <span class="scare-badge">Tier 1</span>
+              </div>
+            </article>
+
+            <article class="entry-card" data-tier="3" data-entry="tcm">
+              <div class="entry-image"><img src="./Images/leatherface.jpg" alt=""></div>
+              <div class="entry-body">
+                <h3><button type="button" class="entry-open" aria-haspopup="dialog">The Texas Chain Saw Massacre (1974)</button></h3>
+                <p>A group of friends break down in the Texas countryside with no fuel. The only help for miles is a lone farmhouse</p>
+                <span class="scare-badge">Tier 3</span>
+              </div>
+            </article>
+          </div>
+
+          <p class="no-results" role="status" hidden>We couldn't find a match with these filters. Please broaden your search.</p>
+        </section>
+      </div>
+    </main>
+
+    <!-- Entry popup shell -->
+    <dialog id="entryDialog" class="entry-dialog" aria-label="Movie details">
+      <div class="dialog-bar">
+        <button type="button" class="dialog-return" data-close>&larr; Back to Horror Classics</button>
+      </div>
+      <div class="dialog-content" id="entryDialogContent"></div>
+    </dialog>
+
+    <!-- Entry Popup: The Sixth Sense (1999) -->
+    <template id="entry-sixthsense">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/ss.jpg" alt="Sixth Sense">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">The Sixth Sense</h2>
+            <p class="detail-meta">Directed by M. Night Shyamalan &middot; Released August 6, 1999 &middot; Supernatural Thriller / Horror</p>
+            <p><span class="scare-badge">Tier 1</span></p>
+            <p>
+              <strong>Rating:</strong> 8.2 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> PG-13 (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=The%20Sixth%20Sense%201999" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0167404/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Following an unexpected tragedy, child psychologist Malcolm Crowe begins treating Cole Sear, a troubled nine year old boy hiding a dark secret: he claims he can see and talk to the dead.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title builds heavy psychological dread with frequent jump scares, featuring disturbing depictions of suicide, blood, and prolonged suffering, plus social drinking, brief profanity, and nonsexual nudity
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#fd">Final Destination (2000)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Final Destination (2000) -->
+    <template id="entry-fd">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/fd.jpg" alt="Final Destination">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Final Destination</h2>
+            <p class="detail-meta">Directed by James Wong &middot; Released March 17, 2000 &middot; Supernatural Horror</p>
+            <p><span class="scare-badge">Tier 1</span></p>
+            <p>
+              <strong>Rating:</strong> 6.7 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=Final%20Destination%202000" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0195714/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            When a teenager has a chilling premonition of a deadly plane crash, he decides to get himself and a group of classmates off the flight just before it explodes, only for Death itself to start hunting down the survivors one by one.
+          </p>
+          <p>
+            The movie's massive success sparked the Final Destination franchise, spawning five more sequels alongside a collection of novels and comic books, kicking off with Final Destination 2 on January 31, 2003.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title contains intense sequences of terror, graphic violence, and strong language throughout
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#saw">Saw (2004)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Predator (1987) -->
+    <template id="entry-predator">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/predator.jpg" alt="Predator">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Predator</h2>
+            <p class="detail-meta">Directed by John McTiernan &middot; Released June 12, 1987 &middot; Sci-fi Horror</p>
+            <p><span class="scare-badge">Tier 1</span></p>
+            <p>
+              <strong>Rating:</strong> 7.8 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=Predator%201987" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0093773/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Arnold Schwarzenegger stars as Dutch, the leader of an elite paramilitary rescue team sent into a Central American rainforest to save hostages, only to find his squad hunted down one by one by a deadly, technologically advanced extraterrestrial warrior known as the Predator.
+          </p>
+          <p>
+            The massive success of Predator launched a franchise spanning six additional films alongside novels, comic books, video games, and collectibles.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title features heavy, graphic bloodshed, strong profanity, and a few brief sexual references
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#alien">Alien (1979)</a></li>
+            <li><a href="#fd">Final Destination (2000)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Halloween (1978) -->
+    <template id="entry-halloween">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/halloween.jpg" alt="Halloween">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Halloween</h2>
+            <p class="detail-meta">Directed by John Carpenter &middot; Released October 27, 1978 &middot; Slasher Horror</p>
+            <p><span class="scare-badge">Tier 2</span></p>
+            <p>
+              <strong>Rating:</strong> 7.7 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=Halloween%201978" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0077651/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Halloween follows the iconic Michael Myers, a killer who was locked away in a mental institution after murdering his teenage sister on Halloween night in the fictional Illinois town of Haddonfield. Fifteen years later, he escapes and returns home, relentlessly stalking teenage babysitter Laurie Strode and her friends while his psychiatrist, Dr. Samuel Loomis, races to track him down before it is too late.
+          </p>
+          <p>
+            Widely regarded as one of the greatest horror movies ever made, Halloween was selected for preservation in the National Film Registry by the Library of Congress in 2006 for being "culturally, historically, or aesthetically significant." Its massive impact launched a franchise spanning thirteen films across multiple branching timelines, alongside a novelization, video game, and comic book series.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title builds heavy dread and suspense, featuring bloody stabbings, fatal weapon attacks, some swearing, and brief sexual nudity
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#scream">Scream (1996)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: A Nightmare on Elm Street (1984) -->
+    <template id="entry-elmstreet">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/nightmare.jpg" alt="A Nightmare on Elm Street">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">A Nightmare on Elm Street</h2>
+            <p class="detail-meta">Directed by Wes Craven &middot; Released November 9, 1984 &middot; Supernatural Slasher</p>
+            <p><span class="scare-badge">Tier 2</span></p>
+            <p>
+              <strong>Rating:</strong> 7.4 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=A%20Nightmare%20on%20Elm%20Street%201984" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0087800/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Birthing one of the most iconic figures of pop culture in Freddy Krueger, A Nightmare on Elm Street follows a group of teenagers being hunted down by Freddy, an undead killer who stalks and murders them inside their own dreams as revenge against the parents who burned him alive. Director Wes Craven loosely inspired the script on real news reports about Hmong refugees mysteriously dying in their sleep during violent nightmares.
+          </p>
+          <p>
+            The film kickstarted a massive horror franchise that includes six sequels, a television series, a crossover with Friday the 13th, a 2010 reboot, and endless merchandise.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            The movie builds sustained psychological tension alongside disturbing supernatural and body-horror imagery. Expect intense on-screen deaths and graphic violence, including broken bones and dismemberment. It also contains strong profanity with crude anatomical language, mild suggestive scenes, brief non-sexual nudity, and instances of heavy alcohol use
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#scream">Scream (1996)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Scream (1996) -->
+    <template id="entry-scream">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/scream.jpg" alt="Scream">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Scream</h2>
+            <p class="detail-meta">Directed by Wes Craven &middot; Released December 18, 1996 &middot; Slasher Horror</p>
+            <p><span class="scare-badge">Tier 2</span></p>
+            <p>
+              <strong>Rating:</strong> 7.5 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=Scream%201996" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0117571/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Set in the fictional town of Woodsboro, California, Scream follows high school student Sidney Prescott and her friends as they become the targets of a masked serial killer terrorizing their community on the anniversary of her mother's murder.
+          </p>
+          <p>
+            Since its release, Scream has been regarded as a genre cornerstone and one of the most influential horror movies of the 1990s, widely credited with revitalizing the slasher genre and popularizing a self-aware, meta approach to horror that inspired countless later works. Its massive success sparked a blockbuster franchise spanning six sequels, alongside an anthology television series.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title packs bloody gore and graphic horror violence, accompanied by plenty of profanity
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#halloween">Halloween (1978)</a></li>
+            <li><a href="#elmstreet">A Nightmare on Elm Street (1984)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Saw (2004) -->
+    <template id="entry-saw">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/saw.jpg" alt="Saw">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Saw</h2>
+            <p class="detail-meta">Directed by James Wan &middot; Released October 29, 2004 &middot; Horror Thriller</p>
+            <p><span class="scare-badge">Tier 3</span></p>
+            <p>
+              <strong>Rating:</strong> 7.6 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=Saw%202004" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0387564/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            Saw unfolds through a nonlinear format centered on the mystery of the Jigsaw Killer, a sadistic mastermind who tests his victims' will to survive by trapping them in deadly games that demand extreme physical sacrifice. The main story in the forefront follows his two latest captives, who wake up chained inside a filthy, decaying bathroom with one given a chilling ultimatum to kill the other in order to save his own family.
+          </p>
+          <p>
+            The massive success of Saw sparked a sprawling horror franchise that includes numerous sequels, video games, theme park attractions, and merchandise, starting with Saw II, which hit theaters just one year later in October 2005.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title packs heavy, grisly gore and strong language
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#fd">Final Destination (2000)</a></li>
+            <li><a href="#tcm">The Texas Chain Saw Massacre (1974)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: The Texas Chain Saw Massacre (1974) -->
+    <template id="entry-tcm">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/leatherface.jpg" alt="Leatherface">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">The Texas Chain Saw Massacre</h2>
+            <p class="detail-meta">Directed by Tobe Hooper &middot; Released October 11, 1974 &middot; Slasher Horror</p>
+            <p><span class="scare-badge">Tier 3</span></p>
+            <p>
+              <strong>Rating:</strong> 7.4 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=The%20Texas%20Chain%20Saw%20Massacre%201974" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0072271/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            The Texas Chain Saw Massacre follows a group of friends who fall prey to a deranged family of cannibals while traveling to visit an old family homestead. Marketed as a true story to draw bigger crowds and serve as a subtle commentary on the era's political climate, the independent classic is largely fictional, though Leatherface and a few grim details were inspired by the real crimes of murderer Ed Gein.
+          </p>
+          <p>
+            Texas Chain Saw Massacre is widely regarded as a genre cornerstone and one of the greatest, most influential horror movies ever made, pioneering slasher staples like power tool murder weapons, the hulking masked killer, and the final girl. Its lasting impact sparked a sprawling franchise expanding the story of Leatherface and his family across sequels, prequels, a remake, comic books, and video games, culminating in its 2024 selection for preservation in the United States National Film Registry by the Library of Congress as culturally, historically, or aesthetically significant.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            This title is packed with intense psychological terror, disturbing depictions of human remains and cannibalism, brutal murders, and strong profanity
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#halloween">Halloween (1978)</a></li>
+            <li><a href="#saw">Saw (2004)</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Entry Popup: Alien (1979) -->
+    <template id="entry-alien">
+      <article class="entry-detail">
+        <div class="detail-top">
+          <img src="./Images/alienmovie.jpg" alt="Alien">
+          <div class="detail-summary">
+            <h2 id="entryDialogTitle">Alien</h2>
+            <p class="detail-meta">Directed by Ridley Scott &middot; Released May 25, 1979 &middot; Sci-fi Horror</p>
+            <p><span class="scare-badge">Tier 3</span></p>
+            <p>
+              <strong>Rating:</strong> 8.4 / 10 (IMDb)
+            </p>
+            <p>
+              <strong>Age rating:</strong> R (MPA)
+            </p>
+            <section class="detail-section">
+              <h3>Where to watch</h3>
+              <div class="detail-links">
+                <a href="https://www.justwatch.com/ca/search?q=Alien%201979" target="_blank" rel="noopener noreferrer">Stream (JustWatch)</a>
+                <a href="https://www.imdb.com/title/tt0078748/" target="_blank" rel="noopener noreferrer">IMDb Page</a>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-section">
+          <h3>About</h3>
+          <p>
+            On its journey back to Earth, the Nostromo spaceship picks up a mysterious distress signal coming from an uncharted planet. While investigating the source, a small landing party discovers a massive chamber filled with thousands of strange eggs, and a creature lunges out from one to latch onto a crew member's face. Unaware of the deadly parasite now growing inside their colleague, the crew brings him back aboard, unleashing a relentless nightmare inside their own ship.
+          </p>
+          <p>
+            Over the years, Alien has been widely celebrated by critics as one of the greatest and most influential sci-fi horror films ever made. In 2002, the Library of Congress officially recognized the movie for being "culturally, historically, or aesthetically significant," selecting it for preservation in the United States National Film Registry.
+          </p>
+        </section>
+
+        <section class="detail-section content-warning">
+          <h3>Content Warning</h3>
+          <p>
+            The movie delivers sudden jump scares, paired with plenty of blood and graphic gore, including dismemberment, exposed viscera, and on-screen deaths. You can also expect some strong profanity, suggestive imagery, and brief nudity in a sexual context
+          </p>
+        </section>
+
+        <section class="detail-section">
+          <h3>Related entries</h3>
+          <ul class="chip-list">
+            <li><a href="#predator">Predator (1987)</a></li>
+            <li><a href="videogames.html#aliengame">Alien: Isolation</a></li>
+          </ul>
+        </section>
+
+        <p class="detail-reviewed">Last reviewed: December 8, 2026</p>
+      </article>
+    </template>
+
+    <!-- Footer -->
+    <footer>
+      <p>Created by Ashwin Subash</p>
+      <p>Title posters made using Canva</p>
+      <p>HallowHub | DigiComm 2203</p>
+      <p><a href="#TOP">Back to top</a></p>
+    </footer>
+    <script src="JavaScript/responsive-topnav.js"></script>
+    <script src="JavaScript/subpage.js"></script>
+  </body>
+</html>
