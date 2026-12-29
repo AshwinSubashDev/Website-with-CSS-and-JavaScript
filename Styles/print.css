@@ -1,0 +1,35 @@
+/*
+    print.css
+
+    Applied when page is printed
+*/
+
+body > header,
+#BannerImage,
+footer a {
+    display: none;
+}
+
+main {
+    display: block;
+    max-width: none;
+}
+
+.story-stage {
+    min-height: 0;
+}
+
+.story-section {
+    position: static;
+    min-height: 0;
+}
+
+section {
+    background-color: transparent !important;
+    break-inside: avoid;
+}
+
+footer {
+    background-color: transparent;
+    border-top: 2px solid black;
+}

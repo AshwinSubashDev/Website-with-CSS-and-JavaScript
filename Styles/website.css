@@ -1,0 +1,72 @@
+/*
+    Website.css
+
+    Styles used on all pages in the site
+*/
+
+body {
+    height: auto;
+    min-height: 100%;
+    font-family: var(--text-font-family);
+    background-color: black;
+    color: var(--colour-2);
+}
+
+/* Headings use the header font. The dialog needs its own selector because it sits outside <main> in the
+   HTML. The nav and banner pick their fonts elsewhere, so they are left out on purpose */
+main :is(h1, h2, h3),
+.entry-dialog :is(h2, h3) {
+    font-family: var(--header-font-family);
+}
+
+/* One shared rule so every kind of panel has the same softened corners. Only the large panels get a
+   permanent shadow, to lift them off the black page. The small cards get theirs on hover instead */
+.story-section,
+.story-visual,
+.page-intro,
+.filters,
+.entries,
+.entry-card,
+.entry-dialog {
+    border-radius: 6px;
+}
+
+.story-section,
+.page-intro {
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Small label above each heading ("WELCOME", "PLAY").
+   Written as main p.section-number so it beats the paragraph styles in home.css and subpage.css. */
+main p.section-number {
+    color: var(--colour-4);
+    font-family: var(--header-font-family);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    letter-spacing: 0.18em;
+    font-weight: bold;
+}
+
+/* z-index matches .story-layout so the footer isn't covered by the pinned banner on the home page */
+footer {
+    position: relative;
+    z-index: 5;
+    background-color: var(--colour-1);
+    padding: 1em;
+    text-align: left;
+}
+
+footer p {
+    padding: 0.5em 1em;
+}
+
+footer a {
+    color: black;
+}
+
+/* 0.01ms rather than 0 so anything waiting on a transition-end event still fires */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+    }
+}

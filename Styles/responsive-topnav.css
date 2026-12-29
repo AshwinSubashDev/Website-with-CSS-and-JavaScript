@@ -1,0 +1,186 @@
+/*
+    Responsive-topnav.css
+
+    Fixed top navigation bar with dropdown menus, and the hamburger menu on small screens
+    The bar is fixed so navigation is always one click away, however far down a long page the visitor is
+*/
+
+:root {
+    /* Height of the fixed bar. Kept in one variable because the page padding, anchor offsets and sticky
+       elements all need to clear it, and home.js reads it for its scroll maths */
+    --nav-offset: 4.5rem;
+}
+
+/* Without this, #links would scroll their target into the space underneath the fixed bar */
+html {
+    scroll-padding-top: var(--nav-offset);
+}
+
+
+/* Transparent by default so the banner photo shows through on the home page */
+body > header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding-block: 1em;
+    text-align: center;
+    font-family: var(--header-font-family);
+    background-color: transparent;
+    transition: background-color 0.35s ease;
+}
+
+/* Turned on by home.js once content scrolls underneath, since white nav text would be unreadable over
+   the cards. (subpage.css keeps it solid from the start: those pages have no photo behind the bar) */
+body > header.nav-solid {
+    background-color: black;
+}
+
+header nav {
+    position: relative;
+    color: white;
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav > ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding-inline: 2em;
+}
+
+/* Auto margin pushes Home to the left edge and the menus to the right, without a spacer element */
+header nav > ul > li:first-child {
+    margin-right: auto;
+}
+
+header nav a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header nav > ul > li,
+.menu-toggle {
+    position: relative;
+}
+
+header nav > ul > li {
+    padding-block: 0.5em;
+    cursor: pointer;
+}
+
+header nav > ul > li:hover {
+    color: var(--colour-1);
+}
+
+/* Soft blur behind each nav label for contrast: no tint, no border, and the edges
+   fade out with a mask so it blends into the image instead of looking like a box */
+header nav > ul > li::before,
+.menu-toggle::before {
+    content: "";
+    position: absolute;
+    inset: -0.5em -1.25em;
+    z-index: -1;
+    pointer-events: none;
+    backdrop-filter: blur(8px);
+    mask-image: radial-gradient(ellipse closest-side, #000 55%, transparent 100%);
+}
+
+.dropdown-content {
+    display: none;
+    flex-direction: column;
+    padding: 0;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    min-width: 12em;
+    z-index: 1001;
+    color: black;
+    text-align: left;
+    background-color: var(--colour-1-light);
+}
+
+.dropdown-content li {
+    padding: 0.5em 1em;
+    white-space: nowrap;
+}
+
+.dropdown-content li:hover {
+    background-color: var(--colour-1);
+}
+
+/* Makes the whole dropdown row clickable, not just the text. The negative margin cancels the li's padding
+   and the link then re-applies it, so the hover highlight and the click target stay the same size */
+.dropdown-content li a {
+    display: block;
+    margin: -0.5em -1em;
+    padding: 0.5em 1em;
+}
+
+/* :focus-within as well as :hover so keyboard users can open the menus too */
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: flex;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+
+@media (width < 90ch) {
+    /* Below this width the full row of menus would no longer fit on one line, so it collapses into a
+       hamburger menu */
+    header nav > ul {
+        gap: 1rem;
+        padding-inline: 1em;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        top: 0.25em;
+        right: 1em;
+        color: white;
+        font-size: 1.5rem;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    header nav > ul > li:not(:first-child) {
+        display: none;
+    }
+
+    /* The bar is solid black while the mobile menu is open, so the listed options are readable over
+       the banner photo on the home page */
+    body > header:has(nav.responsive) {
+        background-color: black;
+    }
+
+    header nav.responsive > ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    header nav.responsive > ul > li {
+        display: block;
+        text-align: left;
+    }
+
+    header nav.responsive > ul > li:first-child {
+        margin-right: 0;
+    }
+
+    /* In the opened mobile menu every dropdown is listed in full: touch screens have no hover to reveal it */
+    header nav.responsive .dropdown-content {
+        display: flex;
+        position: static;
+        color: white;
+        background: none;
+    }
+}

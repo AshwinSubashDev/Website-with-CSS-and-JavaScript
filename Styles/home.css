@@ -1,0 +1,246 @@
+/*
+    Home.css
+
+    Rules applicable only to the home page
+*/
+
+/* ----- Banner ----- */
+
+/* The banner stays pinned while .story-layout (higher z-index) slides up over it,
+   which gives the "curtain" reveal and lets the photo's zoom/blur effect play behind the content */
+.banner {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    min-height: 100dvh;
+    background-color: black;
+}
+
+#BannerImage {
+    position: relative;
+    overflow: hidden;
+    min-height: 100dvh;
+
+    /* Set by home.js as the page scrolls. They live on the image layer (::before) rather than the
+       container, so the zoom/blur doesn't also blur the title text */
+    --banner-scale: 1;
+    --banner-filter: none;
+    --banner-opacity: 1;
+}
+
+/* The negative inset makes the image larger than the box, so the zoom and blur never reveal bare
+   black edges at the sides */
+#BannerImage::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    background-image: url("../Images/tree-nature-forest-branch-fog-sunrise-536366-pxhere.com.jpg");
+    background-size: cover;
+    background-position: center;
+    transform: scale(var(--banner-scale));
+    filter: var(--banner-filter);
+    opacity: var(--banner-opacity);
+    will-change: transform, filter, opacity;
+}
+
+/* Fixed so the title stays centred while the photo is being scrolled and faded behind it */
+.banner-text {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(92vw, 48rem);
+    z-index: 20;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    text-shadow: 2px 2px 6px black;
+    transition: opacity 0.25s ease;
+}
+
+/* Toggled by home.js once the banner is off screen: otherwise the fixed title would float over the cards */
+.banner-text.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.banner-text h1 {
+    font-size: 4rem;
+    margin-bottom: 0.3em;
+}
+
+.banner-text p {
+    padding: 0.5em 1em;
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+}
+
+.banner-button {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 0.8em 2em;
+    transition: background-color 0.3s;
+}
+
+.banner-button:hover {
+    background-color: var(--colour-1);
+    color: black;
+    text-shadow: none;
+}
+
+/* ----- Scrolling sections beside a sticky image panel ----- */
+
+/* The solid black background and higher z-index are what let this block cover the pinned banner */
+.story-layout {
+    position: relative;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: start;
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    background-color: black;
+    padding-block: 2rem;
+}
+
+.story-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    padding: 0 2rem;
+}
+
+/* Each card is pinned inside a stage taller than the screen. The extra height is the scroll distance
+   the card is "held" on screen before the next one arrives, which is also what home.js waits for
+   before it snaps to the next section */
+.story-stage {
+    min-height: 165dvh;
+}
+
+/* Pinned just below the nav bar. scroll-margin-top does the same job for #links, so a jump lands
+   with the card visible instead of under the bar */
+.story-section {
+    position: sticky;
+    top: var(--nav-offset);
+    min-height: calc(100dvh - var(--nav-offset) - 2rem);
+    padding: clamp(2.5rem, 4vw, 4rem) clamp(2rem, 4vw, 3.5rem);
+    scroll-margin-top: var(--nav-offset);
+}
+
+/* Alternate two tints so neighbouring cards read as separate as one replaces the other */
+.story-stage:nth-child(odd) .story-section {
+    background-color: var(--colour-1-light);
+}
+
+.story-stage:nth-child(even) .story-section {
+    background-color: var(--colour-1-lighter);
+}
+
+.story-section-inner {
+    max-width: 42rem;
+    margin-inline: auto;
+}
+
+.story-section header {
+    padding-bottom: 0.5em;
+}
+
+.story-section ul {
+    list-style: disc;
+    padding: 0.5em 0 0.5em 1.75em;
+}
+
+/* Pinned at the same offset as the cards so the image and the active card line up. The height here is a
+   fallback: home.js sets it to match the tallest card so the two always end at the same line */
+.story-visual {
+    position: sticky;
+    top: var(--nav-offset);
+    height: calc(100dvh - var(--nav-offset) - 2rem);
+    min-height: 30rem;
+    margin-right: 2rem;
+    overflow: hidden;
+    isolation: isolate; /* keeps the layers' z-index values inside this panel */
+    background: var(--colour-3);
+}
+
+.story-visual-image,
+.visual-shade {
+    position: absolute;
+    inset: 0;
+}
+
+.story-visual-image {
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.04);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.story-visual-image.is-active {
+    opacity: 1;
+}
+
+.story-visual-image[data-visual="0"] { background-image: url("../Images/nature-person-light-sun-night-sunlight-714473-pxhere.com.jpg"); }
+.story-visual-image[data-visual="1"] { background-image: url("../Images/hand-light-people-girl-white-photography-636890-pxhere.com.jpg"); }
+.story-visual-image[data-visual="2"] { background-image: url("../Images/man-silhouette-walking-person-light-people-863174-pxhere.com.jpg"); }
+
+/* A light dark gradient so the photos stay moodier than the page text cards and don't compete with them */
+.visual-shade {
+    z-index: 1;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.45));
+}
+
+/* Text inside the sections */
+.story-section :is(p, li) {
+    padding-block: 0.5em;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.story-section h2 {
+    margin: 0.25em 0 0.4em;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.15;
+}
+
+@media (width <= 900px) {
+    /* On narrow screens, pinned cards beside a photo would leave too little room for either, so
+       everything stacks in one column and the image is dropped */
+    .story-layout {
+        grid-template-columns: 1fr;
+        padding-block: 1.5rem;
+    }
+
+    .story-visual {
+        display: none;
+    }
+
+    .story-content {
+        padding: 0 1rem;
+    }
+
+    .story-stage {
+        min-height: auto;
+    }
+
+    .story-section {
+        position: static;
+        min-height: auto;
+        padding: 2rem 1.25rem;
+    }
+}
+
+/* Pinning and sliding cards over a fixed image is scroll-driven motion, so it is switched off
+   for visitors who asked for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .story-section,
+    .story-visual {
+        position: static;
+        height: auto;
+    }
+}

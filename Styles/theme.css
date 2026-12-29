@@ -1,0 +1,50 @@
+/*
+    Fonts selected from Google Fonts https://fonts.google.com
+
+    Header: Charis SIL
+    Text:   Rationale
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&family=Rationale&display=swap');
+
+:root {
+    --header-font-family: 'Charis SIL', serif;
+    --text-font-family: 'Rationale', sans-serif;
+}
+
+/*
+    Colour palette: Went for a darker vibe that matched the Halloween season (hence the orange which reminded me of a pumpkin)
+
+    Colours converted to HSL so lighter tints can be made by changing only the saturation/lightness,
+    which keeps every panel colour tied to the one accent colour
+
+    Colour 1     #FF9100     hsl(34, 100%, 50%)      Pumpkin orange (accent colour)
+    Colour 2     #111111     hsl(0, 0%, 6.7%)        Near black (text and dark buttons)
+    Colour 3     #17120F     hsl(22, 21%, 7.5%)      Dark brown (entry box and image panel: warmer than pure black, so they stand out from the page)
+    Colour 4     #8A4300     hsl(29, 100%, 27.1%)    Dark orange (labels and accents: dark enough to read on the light panels, which Colour 1 isn't)
+    Colour 5     #5A2D00     hsl(30, 100%, 17.6%)    Darker orange (small details text: small text needs the extra contrast)
+    Colour 6     #2B211B     hsl(23, 23%, 13.7%)     Brown (behind images while they load, so there's no white flash)
+*/
+
+:root {
+    --colour-1: hsl(34, 100%, 50%);
+    --colour-1-hue: 34;
+    --colour-1-saturation: 100%;
+    --colour-1-lightness: 50%;
+
+    --colour-2: hsl(0, 0%, 6.7%);
+    --colour-3: hsl(22, 21%, 7.5%);
+    --colour-4: hsl(29, 100%, 27.1%);
+    --colour-5: hsl(30, 100%, 17.6%);
+    --colour-6: hsl(23, 23%, 13.7%);
+
+    /* Panel colours are built from Colour 1 so they always match the accent. Desaturating them keeps the
+       panels a soft cream rather than a glaring orange, so the near-black text stays easy to read */
+    --colour-1-light: hsl(var(--colour-1-hue),
+                          calc(var(--colour-1-saturation) - 10%),
+                          calc(var(--colour-1-lightness) + 35%));
+
+    --colour-1-lighter: hsl(var(--colour-1-hue),
+                            calc(var(--colour-1-saturation) - 50%),
+                            calc(var(--colour-1-lightness) + 35%));
+}
